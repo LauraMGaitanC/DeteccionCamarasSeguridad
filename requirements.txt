@@ -1,0 +1,11 @@
+streamlit
+ultralytics>=8.2.0
+torch>=2.2.0
+torchvision>=0.17.0
+opencv-python
+numpy
+pandas
+pyyaml
+tqdm
+
+mediapipe>=0.10.0
